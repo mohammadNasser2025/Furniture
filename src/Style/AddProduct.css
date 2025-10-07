@@ -1,0 +1,78 @@
+.AddProduct {
+    /* height: 100vh; */
+    display: flex;
+  }
+  
+  .main-content {
+    flex: 1;
+    padding: 30px;
+    background-color: #f9f9f9;
+  }
+  
+  h2 {
+    margin-bottom: 20px;
+    color: #333;
+  }
+  .add-product-form select {
+    width: 100%;
+    padding: 10px 12px;
+    margin: 8px 0 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+  }
+  
+  .add-product-form select:focus {
+    border-color: #007bff;
+    outline: none;
+    background-color: #fff;
+  }
+  
+  .add-product-form option {
+    padding: 10px;
+  }
+  
+  .add-product-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    margin-left: 350px;
+  }
+  
+  .add-product-form label {
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #555;
+  }
+  
+  .add-product-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 5px;
+    width: 100%;
+    font-size: 16px;
+  }
+  
+  .add-product-form button {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .add-product-form button:hover {
+    background-color: #218838;
+  }
+  

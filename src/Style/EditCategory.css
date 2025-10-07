@@ -1,0 +1,63 @@
+.EditCategoryPage {
+    display: flex;
+    font-family: sans-serif;
+  }
+  
+  .main-content {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  h2 {
+    margin-bottom: 30px;
+    font-size: 24px;
+    color: #333;
+  }
+  
+  .category-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .category-form label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    align-self: flex-start;
+  }
+  
+  .category-form input {
+    padding: 12px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 16px;
+  }
+  
+  .category-form button {
+    padding: 12px 20px;
+    background-color: #2196f3;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .category-form button:hover {
+    background-color: #1976d2;
+  }
+  
+  .success-message {
+    margin-top: 20px;
+    color: green;
+    font-weight: bold;
+  }
+  

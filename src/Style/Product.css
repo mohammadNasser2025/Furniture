@@ -1,0 +1,91 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.Product{
+    width: 100%;
+    /* margin-top: 20px; */
+}
+.ImageSuperSales{
+        width: 40%;
+        height: 50vh;
+        border-radius: 20px;
+        display: flex;
+        justify-content: space-around;
+        align-items: flex-start;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        position: relative;
+        /* background: linear-gradient(to right, red, yellow, green); */
+
+}
+.info-Sales{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    color:white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.Sales-Price{
+    height: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+#btnShowNow{
+    background-color: teal;
+    color: white;
+    border-radius: 30px;
+    font-size: 16px;
+    border:1px solid teal;
+    padding: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.Our-Product{
+    display: flex;
+    flex-direction: column;
+}
+.mg{
+    margin-left: 30px;
+    margin-top: 10px;
+}
+.ImageLeft{
+    width: 35%;
+    height: 50vh;
+    border-radius: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.Product-Sales{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.Sales-Price-top{
+    color:white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+@media only screen and (max-width:600px){
+    .Product-Sales{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .ImageSuperSales{
+        width: 95%;
+    }
+    .ImageLeft{
+        width: 95%;
+    }
+} 

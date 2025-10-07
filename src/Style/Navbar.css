@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+}
+.Navbar{
+    width:100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+}
+.sh{
+    display: none;
+}
+.Container-Link{
+    width:50%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap:10px;
+}
+.Link{
+    text-decoration: none;
+    color:black;
+}
+.active-link {
+    position: relative;
+  }
+  
+  .active-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px; 
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: black; 
+  }
+  
+.Logo{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+}
+.screen-phone{
+    display: none;
+}
+  .icons-log {
+    font-size: 1.5rem; /* ou 24px */
+    cursor: pointer;
+    color: #333; /* ou ce qui va avec ton design */
+    transition: color 0.3s ease;
+  }
+  
+  .icons-log:hover {
+    color: #a67c52; /* couleur hover, par exemple */
+  }
+.icons{
+    width: 15%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.icons-menu{
+    display: none;
+}
+#nb{
+    display:none;
+}
+.navbar-principale{
+    display: flex;
+    flex-direction: column;
+}
+.lnk{
+    display: none;
+}
+@media only screen and (max-width:700px){
+    .Container-Link{
+        display: none;
+    }
+    .icons{
+        display: none;
+    }
+    .icons-menu{
+        display: block;
+    }
+    .icons1{
+        width: 20%;
+        display: flex;
+        justify-content: space-between;
+    }
+    .Navbar{
+        justify-content: space-between;
+    }
+    #open{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .sh{
+        display: block;
+    }
+    .lnk{
+        display: flex;
+    }
+    #nb{
+        display:flex;
+    }
+}
+
+  .cart-icon {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    min-width: 16px;
+    height: 16px;
+    background-color: #ff4d4d;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 4px;
+    z-index: 5;
+    border: 1px solid white;
+  }
+  

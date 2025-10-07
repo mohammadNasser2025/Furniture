@@ -1,0 +1,91 @@
+/* Style global */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+}
+
+/* Container principal */
+.wash-list-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Titre */
+.wash-list-container h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+}
+
+/* Liste des éléments */
+.wash-list-container ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Élément de la liste */
+.wash-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #f5f5f5;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.wash-item:hover {
+    background-color: #e0f7fa;
+}
+
+.wash-item span {
+    font-size: 1rem;
+    color: #333;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .wash-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .wash-item span {
+        margin-bottom: 5px;
+    }
+
+    .wash-list-container h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .wash-list-container {
+        padding: 15px 10px;
+    }
+
+    .wash-item {
+        padding: 10px;
+    }
+
+    .wash-item span {
+        font-size: 0.95rem;
+    }
+}
+#btn-Wishe{
+     background: none;      
+    border: none;           
+    color: #333;            
+    font-size: 1rem;       
+    cursor: pointer;      
+    padding: 10px 15px;   
+    outline: none; 
+}
